@@ -1,5 +1,8 @@
 Welcome to the NODA15-Workshop wiki!
 
+(First of all, create a CartoDB account here: https://cartodb.com/signup)
+
+
 What we will be doing today.
 
 # Part 1 - CartoDB Presentation
