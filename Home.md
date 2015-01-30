@@ -82,7 +82,8 @@ http://droughtmonitor.unl.edu/AboutUs/ClassificationScheme.aspx
 
 ### Filter our States
 
-First, upload the 
+First, upload the statesp020 file from here: https://www.dropbox.com/sh/u0mqakfleccyodt/AAAc8gJc5cHIVfodvhAApwW7a?dl=0
+
 
 ````SELECT * FROM statesp020 LIMIT 1````
 
